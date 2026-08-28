@@ -1,0 +1,11 @@
+{"produto_id": 1, "nome_produto": "Notebook Gamer Pro", "categoria": "Eletrônicos", "preco_base": 4500.0}
+{"produto_id": 1, "nome_produto": "Notebook Gamer Pro (Duplicado)", "categoria": "Eletrônicos", "preco_base": 4500.0}
+{"produto_id": 2, "nome_produto": "Smartphone Premium", "categoria": "Eletrônicos", "preco_base": 2800.0}
+{"produto_id": 3, "nome_produto": "Monitor UltraWide 34", "categoria": "Eletrônicos", "preco_base": 1850.0}
+{"produto_id": 4, "nome_produto": "Teclado Mecânico RGB", "categoria": "Periféricos", "preco_base": 350.0}
+{"produto_id": 5, "nome_produto": "Mouse Óptico Sem Fio", "categoria": "Periféricos", "preco_base": 95.0}
+{"produto_id": 6, "nome_produto": "Cadeira Ergonômica", "categoria": "Móveis", "preco_base": 890.0}
+{"produto_id": 7, "nome_produto": "Headset Noise Cancelling", "categoria": "Áudio", "preco_base": 420.0}
+{"produto_id": 8, "nome_produto": "Cabo HDMI 2.1", "categoria": "Acessórios", "preco_base": 45.0}
+{"produto_id": 9, "nome_produto": "Webcam Full HD 1080p", "categoria": "Periféricos", "preco_base": 220.0}
+{"produto_id": 10, "nome_produto": "Hub USB-C 7 em 1", "categoria": "Acessórios", "preco_base": 140.0}

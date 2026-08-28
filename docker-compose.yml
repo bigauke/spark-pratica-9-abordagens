@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  spark-pratica-9:
+    build: .
+    volumes:
+      - .:/app
+    command: >
+      bash -c "python /app/script_pratica_9.py > /app/resultado.txt"

@@ -1,0 +1,51 @@
+cliente_id,nome,cidade,segmento
+CLI-001,Karina Ribeiro 1,São Paulo,VIP
+CLI-002,Lucas Martins 2,Rio de Janeiro,Comum
+CLI-003,Diego Santos 3,Campinas,VIP
+CLI-004,Karina Ribeiro 4,Porto Alegre,VIP
+CLI-005,João Barbosa 5,Belo Horizonte,VIP
+CLI-006,Ana Silva 6,São Paulo,Comum
+CLI-007,Diego Santos 7,Curitiba,VIP
+CLI-008,Isabela Alves 8,Campinas,VIP
+CLI-009,Diego Santos 9,Belo Horizonte,Comum
+CLI-010,Ana Silva 10,Campinas,VIP
+CLI-011,Fernando Costa 11,Rio de Janeiro,Comum
+CLI-012,Diego Santos 12,Rio de Janeiro,VIP
+CLI-013,Carlos Oliveira 13,Belo Horizonte,VIP
+CLI-014,Fernando Costa 14,Rio de Janeiro,Comum
+CLI-015,Ana Silva 15,Porto Alegre,VIP
+CLI-016,Isabela Alves 16,São Paulo,VIP
+CLI-017,Carlos Oliveira 17,Curitiba,Comum
+CLI-018,Karina Ribeiro 18,Curitiba,Comum
+CLI-019,João Barbosa 19,Campinas,VIP
+CLI-020,Ana Silva 20,Porto Alegre,Comum
+CLI-021,Elena Lima 21,São Paulo,Comum
+CLI-022,Carlos Oliveira 22,Belo Horizonte,Comum
+CLI-023,Heitor Rocha 23,Porto Alegre,Comum
+CLI-024,Beatriz Souza 24,Rio de Janeiro,Comum
+CLI-025,Diego Santos 25,Porto Alegre,Comum
+CLI-026,Lucas Martins 26,Porto Alegre,VIP
+CLI-027,João Barbosa 27,Porto Alegre,Comum
+CLI-028,Isabela Alves 28,Porto Alegre,Comum
+CLI-029,Beatriz Souza 29,Belo Horizonte,VIP
+CLI-030,Elena Lima 30,Porto Alegre,Comum
+CLI-031,Karina Ribeiro 31,Rio de Janeiro,VIP
+CLI-032,Diego Santos 32,São Paulo,Comum
+CLI-033,Gabriela Pereira 33,Rio de Janeiro,VIP
+CLI-034,Diego Santos 34,Curitiba,Comum
+CLI-035,Diego Santos 35,Porto Alegre,VIP
+CLI-036,Gabriela Pereira 36,Porto Alegre,VIP
+CLI-037,Beatriz Souza 37,Rio de Janeiro,Comum
+CLI-038,Diego Santos 38,Porto Alegre,Comum
+CLI-039,Lucas Martins 39,Curitiba,VIP
+CLI-040,João Barbosa 40,Belo Horizonte,Comum
+CLI-041,Diego Santos 41,Campinas,VIP
+CLI-042,Carlos Oliveira 42,São Paulo,VIP
+CLI-043,Beatriz Souza 43,Porto Alegre,Comum
+CLI-044,Karina Ribeiro 44,Belo Horizonte,VIP
+CLI-045,Gabriela Pereira 45,Belo Horizonte,VIP
+CLI-046,Isabela Alves 46,Rio de Janeiro,VIP
+CLI-047,Karina Ribeiro 47,Porto Alegre,VIP
+CLI-048,Karina Ribeiro 48,Curitiba,Comum
+CLI-049,Karina Ribeiro 49,Rio de Janeiro,VIP
+CLI-050,Elena Lima 50,Belo Horizonte,Comum
